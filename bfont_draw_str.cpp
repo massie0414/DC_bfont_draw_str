@@ -4,8 +4,8 @@ int main(int argc, char **argv)
 {
     vid_set_mode(DM_640x480, PM_RGB565);
 
-    int x = 50;
-    int y = 100;
+    int x = 150;
+    int y = 250;
 
     bfont_draw_str(
         vram_s + x * 640 + y,	// どこに文字を描くか
